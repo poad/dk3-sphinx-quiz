@@ -15,8 +15,8 @@
     "lint-fix": "pnpm '/^.*:fix$/'"
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.5",
-    "solid-js": "^2.0.5"
+    "@solidjs/web": "^2.0.6",
+    "solid-js": "^2.0.6"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
@@ -36,7 +36,7 @@
   "engines": {
     "runtime": {
       "name": "node",
-      "version": "^26.15.0",
+      "version": "^26.15.1",
       "onFail": "download"
     }
   }
